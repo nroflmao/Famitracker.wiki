@@ -1,4 +1,5 @@
  - When Naming Songs or Instruments in FamiTracker, do not use Hyphen ("-") or will cause NESmaker to fail build!
+    - Spaces seem to be OK....
 
  - Note limit: 640 Notes per Channel, e.g.
     - 4 Frames at 160
