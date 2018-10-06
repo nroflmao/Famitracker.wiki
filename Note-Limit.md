@@ -7,4 +7,4 @@
 
 Also note 2560 Notes Total (4 Channels)
 
-![image](https://user-images.githubusercontent.com/19954754/46574976-63103600-c97a-11e8-9033-015d9feed7de.png)
+![image](https://user-images.githubusercontent.com/19954754/46575004-eb8ed680-c97a-11e8-81b7-dac55788d60f.png)
