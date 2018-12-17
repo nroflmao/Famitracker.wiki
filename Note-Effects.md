@@ -1,5 +1,7 @@
 http://famitracker.com/wiki/index.php?title=Effect_list
 
+http://famitracker.com/wiki/index.php?title=Pattern_editor
+
 ### Effects:  
  - Arpeggio: 0, second two digits half step increases
      - Example for C base note is : 037 =C-Dflat-G  
