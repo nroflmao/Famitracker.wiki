@@ -4,8 +4,8 @@
  - Note limit: 640 Notes per Channel, e.g.
     - 4 Frames at 160
     - 3 Frames at 192 + 1 Frame at 64
-    - 2 Frames at 256 + 1 Frame at 128
-      Edit: 3 frames at 256 seems to work also!
+    - 2 Frames at 256 + 1 Frame at 128   
+      _**Edit: 3 frames at 256 seems to work also!**_
     - 5 Frames at 128
     - 10 Frames at 64
 
