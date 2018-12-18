@@ -50,6 +50,10 @@ The frames won't likely line up so that is the tricky part.  When starting a new
 Here's an example from a different song which shows how i had to re-apply the note sounds to fix the note dropout when imported into NESmaker:
 ![image](https://user-images.githubusercontent.com/19954754/50180387-75daab80-02d7-11e9-9f30-23e7fdddc4ae.png)
 
+Here's an example of transposing a Sound Effect.  I created an instrument which follows the Volume scaling shown in the sound effect.  I like to leave the effects channels in the transposed files not because they do anything (they don't seem to have an effect once put into NESmaker / ggsound) but so i can remember what the expected instrument is supposed to look like and where the effect sound cuts are supposed to happen. 
+From this transpose I can see the volume envelope I need and that I need a Duty 2 (V02) and a sound cut note.
+![image](https://user-images.githubusercontent.com/19954754/50180522-d4078e80-02d7-11e9-89da-8c3fabcab261.png)  
+
 
 
 
