@@ -41,8 +41,13 @@ NESmaker supports import of files that are 256 rows x 3 Frames or lower.  Anythi
 Original tracks are often much longer than allowed by NESmaker, so need to cut and paste and patch together the section you want most.  I often break it down into sub-songs.  
 ![image](https://user-images.githubusercontent.com/19954754/50179547-4c208500-02d5-11e9-82df-958403188172.png)  
 
-Here is my transposed file with changes i made circled.  Notice I started my track from a copy/paste from the middle of the original track.  So i had to copy some of the effects settings down from the top of the other track which were inherited from the place I cut.  The V02 is probably not necessary/used in NESmaker but I added the Duty set to 2 to take care of that.  
+Here is my transposed file with changes i made circled.  Notice I started my track from a copy/paste from the middle of the original track.  So i had to copy some of the effects settings down from the top of the other track which were inherited from the place I cut.  The V02 is probably not necessary/used in NESmaker but I added the Duty set to 2 to take care of that.  I've not found a good translation for the P effect (pitch) so i ignore it, doesn't seem to matter much.
 ![image](https://user-images.githubusercontent.com/19954754/50179650-91dd4d80-02d5-11e9-8c11-a8008856221d.png)
+
+The frames won't likely line up so that is the tricky part.  When starting a new frame, you may need to replay the notes at the top of the frame that are supposed to be carried through (A#4 on Pulse 2 is example here, other notes were stopped before this) or else you  will hear the note drop out in NESmaker when crossing frames (might be a ggsound thing).
+![image](https://user-images.githubusercontent.com/19954754/50180140-d3222d00-02d6-11e9-84eb-37bf2b3a74b6.png)  
+
+
 
 
 
