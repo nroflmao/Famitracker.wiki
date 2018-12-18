@@ -32,8 +32,18 @@ V02 translates to Duty cycle.  Be sure to keep the Sequence # aligned with instr
 Note cuts can be accomplished using the note cut or by creating a Stop Sound note.  Stop Sound seems to be more robust for NESMaker which uses GGSound
 ![image](https://user-images.githubusercontent.com/19954754/50179170-568e4f00-02d4-11e9-85df-f859e99d7f0e.png)  
 
+I typically name my instruments after the effects envelopes I've applied  
+![image](https://user-images.githubusercontent.com/19954754/50179332-c0a6f400-02d4-11e9-8058-784fb95da634.png)  
 
-![image](https://user-images.githubusercontent.com/19954754/50178777-6ce7db00-02d3-11e9-839e-5dfb4366b907.png)
+NESmaker supports import of files that are 256 rows x 3 Frames or lower.  Anything longer than that will get an error when importing to NESmaker.  I like to Export to a Temp Text file and import into NESmaker to make sure I didn't create an error so i still have the old text file to reimport if needed.  NESmaker is very finicky about the format (no hyphens in name, etc refer to tips & tricks section) so its good to import a draft file first to make sure it work.
+![image](https://user-images.githubusercontent.com/19954754/50179399-efbd6580-02d4-11e9-9d82-bcbd5a150ef8.png)  
+
+Original tracks are often much longer than allowed by NESmaker, so need to cut and paste and patch together the section you want most.  I often break it down into sub-songs.  
+![image](https://user-images.githubusercontent.com/19954754/50179547-4c208500-02d5-11e9-82df-958403188172.png)  
+
+
+
+
 
 
 
