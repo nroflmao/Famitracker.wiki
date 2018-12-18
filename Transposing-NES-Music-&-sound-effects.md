@@ -30,7 +30,8 @@ V02 translates to Duty cycle.  Be sure to keep the Sequence # aligned with instr
 ![image](https://user-images.githubusercontent.com/19954754/50179069-20e96600-02d4-11e9-9ffc-bf9acbc70dd7.png)
 
 Note cuts can be accomplished using the note cut or by creating a Stop Sound note.  Stop Sound seems to be more robust for NESMaker which uses GGSound
-Update: I've since replaced all the "--" Note cuts with Stop Sound notes as these seem to be more robust, especially with sound effects.  
+Update: I'm tempted to replace all the "--" Note cuts with Stop Sound notes as these seem to be more robust, especially with sound effects.  The problem is then when doing an instrument replacement, these notes get changed with it which is a problem with music tracks where its hard to filter the stop sound notes out from the regular notes without using "--".  
+I would probably finalize a track (if i know i'm not going to change it anymore) with stop sound notes but too much work as long as still modifying the track.  
 ![image](https://user-images.githubusercontent.com/19954754/50179170-568e4f00-02d4-11e9-85df-f859e99d7f0e.png)  
 
 I typically name my instruments after the effects envelopes I've applied  
