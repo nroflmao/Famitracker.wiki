@@ -47,6 +47,9 @@ Here is my transposed file with changes i made circled.  Notice I started my tra
 The frames won't likely line up so that is the tricky part.  When starting a new frame, you may need to replay the notes at the top of the frame that are supposed to be carried through (A#4 on Pulse 2 is example here, other notes were stopped before this) or else you  will hear the note drop out in NESmaker when crossing frames (might be a ggsound thing).
 ![image](https://user-images.githubusercontent.com/19954754/50180140-d3222d00-02d6-11e9-84eb-37bf2b3a74b6.png)  
 
+Here's an example from a different song which shows how i had to re-apply the note sounds to fix the note dropout when imported into NESmaker:
+![image](https://user-images.githubusercontent.com/19954754/50180387-75daab80-02d7-11e9-9f30-23e7fdddc4ae.png)
+
 
 
 
