@@ -54,7 +54,7 @@ Here's an example from a different song which shows how i had to re-apply the no
 
 Here's an example of transposing a Sound Effect.  I created an instrument which follows the Volume scaling shown in the sound effect.  I like to leave the effects channels in the transposed files not because they do anything (they don't seem to have an effect once put into NESmaker / ggsound) but so i can remember what the expected instrument is supposed to look like and where the effect sound cuts are supposed to happen. 
 
-_**Update: Use the Stop Sound Note instead of the "--" to stop a sound effect or you will get strange cuts in your music when you play a sound, etc.  Probably a good tip in general only to use the Stop Sound since the "--" sound cuts seem to be buggy in NesMaker / ggsound.**_
+_**Update: Use the Stop Sound Note instead of the "--" to stop a sound effect or you will get strange cuts in your music when you play a sound, etc.  Probably a good tip in general only to use the Stop Sound since the "--" sound cuts seem to be buggy in NesMaker / ggsound.  But the drawback is when replacing instruments, the stop sound note will get replaced as well so for music its still easier to use the "--" note as it won't get hit by instrument replace.**_
 
 From this transpose I can see the volume envelope I need and that I need a Duty 2 (V02) and a sound cut note.
 I also like to double up the sound effects on both Pulse channels to give the stereo effect
