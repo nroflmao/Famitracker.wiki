@@ -30,6 +30,7 @@ V02 translates to Duty cycle.  Be sure to keep the Sequence # aligned with instr
 ![image](https://user-images.githubusercontent.com/19954754/50179069-20e96600-02d4-11e9-9ffc-bf9acbc70dd7.png)
 
 Note cuts can be accomplished using the note cut or by creating a Stop Sound note.  Stop Sound seems to be more robust for NESMaker which uses GGSound
+Update: I've since replaced all the "--" Note cuts with Stop Sound notes as these seem to be more robust, especially with sound effects.  
 ![image](https://user-images.githubusercontent.com/19954754/50179170-568e4f00-02d4-11e9-85df-f859e99d7f0e.png)  
 
 I typically name my instruments after the effects envelopes I've applied  
@@ -51,6 +52,9 @@ Here's an example from a different song which shows how i had to re-apply the no
 ![image](https://user-images.githubusercontent.com/19954754/50180387-75daab80-02d7-11e9-9f30-23e7fdddc4ae.png)
 
 Here's an example of transposing a Sound Effect.  I created an instrument which follows the Volume scaling shown in the sound effect.  I like to leave the effects channels in the transposed files not because they do anything (they don't seem to have an effect once put into NESmaker / ggsound) but so i can remember what the expected instrument is supposed to look like and where the effect sound cuts are supposed to happen. 
+
+_**Update: Use the Stop Sound Note instead of the "--" to stop a sound effect or you will get strange cuts in your music when you play a sound, etc.  Probably a good tip in general only to use the Stop Sound since the "--" sound cuts seem to be buggy in NesMaker / ggsound.**_
+
 From this transpose I can see the volume envelope I need and that I need a Duty 2 (V02) and a sound cut note.
 I also like to double up the sound effects on both Pulse channels to give the stereo effect
 ![image](https://user-images.githubusercontent.com/19954754/50180522-d4078e80-02d7-11e9-89da-8c3fabcab261.png)  
