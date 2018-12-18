@@ -41,6 +41,8 @@ NESmaker supports import of files that are 256 rows x 3 Frames or lower.  Anythi
 Original tracks are often much longer than allowed by NESmaker, so need to cut and paste and patch together the section you want most.  I often break it down into sub-songs.  
 ![image](https://user-images.githubusercontent.com/19954754/50179547-4c208500-02d5-11e9-82df-958403188172.png)  
 
+Here is my transposed file with changes i made circled.  Notice I started my track from a copy/paste from the middle of the original track.  So i had to copy some of the effects settings down from the top of the other track which were inherited from the place I cut.  The V02 is probably not necessary/used in NESmaker but I added the Duty set to 2 to take care of that.  
+![image](https://user-images.githubusercontent.com/19954754/50179650-91dd4d80-02d5-11e9-8c11-a8008856221d.png)
 
 
 
